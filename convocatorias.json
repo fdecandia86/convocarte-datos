@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-11-09",
+  "actualizado": "2026-11-23",
   "convocatorias": [
     {
       "id": "int-subsidios-ventanilla-permanente",
@@ -872,7 +872,7 @@
         "es",
         "en"
       ],
-      "resumen": "Festival de cine independiente de Buenos Aires (edición 2026: 15 al 26 de abril). La inscripción es gratuita y en línea. En la edición pasada estuvo abierta del 1 de octubre al 18 de diciembre.",
+      "resumen": "Festival de cine independiente de Buenos Aires (edición 2026: 15 al 26 de abril). La inscripción es gratuita y en línea. En la edición pasada estuvo abierta del 1 de octubre al 18 de diciembre. La 28ª edición está anunciada del 7 al 18 de abril de 2027.",
       "requisitos": [
         "Películas terminadas de cualquier país.",
         "Cumplir los requisitos de estreno de cada sección.",
@@ -900,7 +900,7 @@
         "largometraje",
         "estreno"
       ],
-      "verificado": "2026-10-19"
+      "verificado": "2026-11-23"
     },
     {
       "id": "festival-cine-mar-del-plata-inscripcion",
@@ -2590,7 +2590,7 @@
       "idiomas": [
         "es"
       ],
-      "resumen": "Principales premios de las artes escénicas en España. Las compañías profesionales inscriben espectáculos estrenados o en gira durante el año. La 30ª edición tendrá su gala el 3 de mayo de 2027 en Vigo; la edición anterior cerró la inscripción el 21 de noviembre.",
+      "resumen": "Principales premios de las artes escénicas en España. Las compañías profesionales inscriben espectáculos estrenados o en gira durante el año. La 30ª edición tendrá su gala el 3 de mayo de 2027 en Vigo; la edición anterior cerró la inscripción el 21 de noviembre. La gala de la 30ª edición es el 3 de mayo de 2027 en Vigo. El plazo estimado para esa edición ya pasó y la fecha de la siguiente está proyectada.",
       "requisitos": [
         "Compañía o productora profesional.",
         "Espectáculo estrenado o en gira en el período que fijan las bases."
@@ -2605,7 +2605,7 @@
         "Visibilidad ante programadores."
       ],
       "apertura": null,
-      "cierre": "2026-11-21",
+      "cierre": "2027-11-21",
       "fechasEstimadas": true,
       "periodicidad": "ANUAL",
       "url": "https://www.premiosmax.com",
@@ -2617,7 +2617,7 @@
         "danza",
         "circo"
       ],
-      "verificado": "2026-11-02"
+      "verificado": "2026-11-23"
     },
     {
       "id": "fira-tarrega-programa-oficial",
@@ -2758,7 +2758,7 @@
         "festival",
         "dirección escénica"
       ],
-      "verificado": "2026-10-12"
+      "verificado": "2026-11-23"
     },
     {
       "id": "festival-de-malaga-inscripcion",
@@ -3862,7 +3862,7 @@
       "idiomas": [
         "en"
       ],
-      "resumen": "El festival de artes más grande del mundo, de acceso abierto: cualquier artista que consiga una sala puede registrar su espectáculo. La edición 2027 (80ª) será del 6 al 30 de agosto. Para 2026 el registro abrió el 12 de enero; aún no hay fechas de registro 2027.",
+      "resumen": "El festival de artes más grande del mundo, de acceso abierto: cualquier artista que consiga una sala puede registrar su espectáculo. La edición 2027 (80ª) será del 6 al 30 de agosto. Para 2026 el registro abrió el 12 de enero; aún no hay fechas de registro 2027. Para la 80ª edición (6 al 30 de agosto de 2027) el registro de espectáculos abre el 11 de enero de 2027, según la web oficial; las tarifas de registro suben.",
       "requisitos": [
         "Conseguir sala (venue) en Edimburgo.",
         "Pagar la tasa de registro del Fringe."
@@ -3876,7 +3876,7 @@
         "Inclusión en el programa oficial y venta de entradas.",
         "Acceso a programadores y prensa (Arts Industry)."
       ],
-      "apertura": "2027-01-12",
+      "apertura": "2027-01-11",
       "cierre": null,
       "fechasEstimadas": true,
       "periodicidad": "ANUAL",
@@ -3889,7 +3889,7 @@
         "escocia",
         "comedia"
       ],
-      "verificado": "2026-10-11"
+      "verificado": "2026-11-23"
     },
     {
       "id": "festival-off-avignon-inscripcion",
@@ -6771,7 +6771,7 @@
         "3D",
         "INCAA"
       ],
-      "verificado": "2026-10-19"
+      "verificado": "2026-11-23"
     },
     {
       "id": "incaa-concurso-series-cortas-ficcion",
@@ -11932,7 +11932,7 @@
       "idiomas": [
         "es"
       ],
-      "resumen": "Convocatoria del INT a elencos rionegrinos para la Fiesta Provincial del Teatro, que elige la obra que representa a Río Negro en la Fiesta Nacional. Para la Fiesta 2024 la inscripción cerró el 11 de noviembre de 2023; fecha de cierre proyectada.",
+      "resumen": "Convocatoria del INT a elencos rionegrinos para la Fiesta Provincial del Teatro, que elige la obra que representa a Río Negro en la Fiesta Nacional. Para la Fiesta 2024 la inscripción cerró el 11 de noviembre de 2023; fecha de cierre proyectada. No se encontró una convocatoria 2026; la fecha de 2027 está proyectada.",
       "requisitos": [
         "Elencos de la provincia (residencia según el reglamento del INT).",
         "Espectáculo estrenado con funciones ante público (el reglamento suele pedir al menos 4 funciones en fechas distintas).",
@@ -11950,7 +11950,7 @@
         "Pago de funciones según reglamento."
       ],
       "apertura": null,
-      "cierre": "2026-11-11",
+      "cierre": "2027-11-11",
       "fechasEstimadas": true,
       "periodicidad": "ANUAL",
       "url": "https://inteatro.ar/convocatorias/",
@@ -11963,7 +11963,7 @@
         "Río Negro",
         "teatro independiente"
       ],
-      "verificado": "2026-11-02"
+      "verificado": "2026-11-23"
     },
     {
       "id": "neuquen-fiesta-provincial-teatro-int",
@@ -12932,7 +12932,7 @@
       "idiomas": [
         "es"
       ],
-      "resumen": "Festival de cine de autor de la UNAM. Recibe películas para la Competencia Internacional y Ahora México. En 2024 la convocatoria cerró el 11 de noviembre; la fecha de la próxima edición está proyectada.",
+      "resumen": "Festival de cine de autor de la UNAM. Recibe películas para la Competencia Internacional y Ahora México. En 2024 la convocatoria cerró el 11 de noviembre; la fecha de la próxima edición está proyectada. No se encontró la convocatoria para 2027; la fecha está proyectada al ciclo siguiente.",
       "requisitos": [
         "Películas de 25 minutos o más.",
         "Producidas en los últimos uno o dos años según bases.",
@@ -12948,7 +12948,7 @@
         "Premios de las competencias."
       ],
       "apertura": null,
-      "cierre": "2026-11-11",
+      "cierre": "2027-11-11",
       "fechasEstimadas": true,
       "periodicidad": "ANUAL",
       "url": "https://ficunam.unam.mx",
@@ -12960,7 +12960,7 @@
         "festival",
         "México"
       ],
-      "verificado": "2026-11-02"
+      "verificado": "2026-11-23"
     },
     {
       "id": "mx-ficm-morelia-inscripcion",
@@ -15615,7 +15615,7 @@
     },
     {
       "id": "es-premi-angel-guimera-2027",
-      "titulo": "Premi Àngel Guimerà de Literatura Dramàtica 2027",
+      "titulo": "Premi Àngel Guimerà de Literatura Dramàtica",
       "organizacion": "Diputació de Barcelona",
       "tipo": "PREMIO",
       "disciplinas": [
@@ -15649,7 +15649,7 @@
       "idiomas": [
         "ca"
       ],
-      "resumen": "Premio de literatura dramática de la Diputació de Barcelona, que en 2026 reemplazó al Premi Frederic Roda. Da 15.000 € y la Diputació edita la obra ganadora en catalán. El plazo cierra el 16 de noviembre de 2026; revisá en las bases el idioma exigido y los requisitos de la obra.",
+      "resumen": "Premio de literatura dramática de la Diputació de Barcelona, que en 2026 reemplazó al Premi Frederic Roda. Da 15.000 € y la Diputació edita la obra ganadora en catalán. El plazo cierra el 16 de noviembre de 2026; revisá en las bases el idioma exigido y los requisitos de la obra. La convocatoria 2027 cerró el 16 de noviembre de 2026; la fecha de la próxima está proyectada.",
       "requisitos": [
         "Obra dramática según las bases de la convocatoria 2027."
       ],
@@ -15662,8 +15662,8 @@
         "Edición en catalán de la obra ganadora."
       ],
       "apertura": null,
-      "cierre": "2026-11-16",
-      "fechasEstimadas": false,
+      "cierre": "2027-11-16",
+      "fechasEstimadas": true,
       "periodicidad": "ANUAL",
       "url": "https://info-cemical.diba.cat/documents/d/cultura/anunci-bopb_extracte_premi-angel-guimera_2027",
       "urlBases": "https://info-cemical.diba.cat/documents/d/cultura/bases_premi-angel-guimera_2027_definitiva",
@@ -15674,7 +15674,7 @@
         "premio",
         "catalán"
       ],
-      "verificado": "2026-10-12"
+      "verificado": "2026-11-23"
     },
     {
       "id": "jujuy-festival-cine-de-las-alturas",
@@ -16451,7 +16451,7 @@
       "idiomas": [
         "en"
       ],
-      "resumen": "Programa de residencias en Berlín para artistas consolidados de cine, literatura y música y sonido. Las artes visuales entran solo por nominación. En los últimos ciclos la postulación abrió a mediados de octubre y cerró el 15 de diciembre; la fecha de este ciclo está proyectada.",
+      "resumen": "Programa de residencias en Berlín para artistas consolidados de cine, literatura y música y sonido. Las artes visuales entran solo por nominación. En los últimos ciclos la postulación abrió a mediados de octubre y cerró el 15 de diciembre; la fecha de este ciclo está proyectada. Para las residencias 2028 la postulación va del 19 de octubre al 15 de diciembre de 2026 (23:59 CET), según un listado de convocatorias; confirmalo en la web del DAAD.",
       "requisitos": [
         "Artistas con trayectoria; quedan afuera emergentes y estudiantes.",
         "No pueden volver a postular quienes ya fueron becarios."
@@ -16462,9 +16462,9 @@
       "beneficios": [
         "Residencia en Berlín con apoyo del DAAD."
       ],
-      "apertura": null,
+      "apertura": "2026-10-19",
       "cierre": "2026-12-15",
-      "fechasEstimadas": true,
+      "fechasEstimadas": false,
       "periodicidad": "ANUAL",
       "url": "https://www.berliner-kuenstlerprogramm.de/en/",
       "urlBases": null,
@@ -16475,7 +16475,7 @@
         "cine",
         "música"
       ],
-      "verificado": "2026-10-26"
+      "verificado": "2026-11-23"
     },
     {
       "id": "gb-raindance-film-festival-2027",
@@ -16576,7 +16576,7 @@
         "fr",
         "es"
       ],
-      "resumen": "Residencia de 11 meses en Madrid desde septiembre, con 12 plazas en la última ronda. No hay requisito de nacionalidad, pero el proyecto tiene que vincularse con la Península Ibérica. Para 2026-2027 el plazo cerró el 28 de noviembre de 2025; la fecha de la ronda 2027-2028 está proyectada.",
+      "resumen": "Residencia de 11 meses en Madrid desde septiembre, con 12 plazas en la última ronda. No hay requisito de nacionalidad, pero el proyecto tiene que vincularse con la Península Ibérica. Para 2026-2027 el plazo cerró el 28 de noviembre de 2025; la fecha de la ronda 2027-2028 está proyectada. Para 2027-2028 un listado de becas indica postulación del 19 de octubre al 27 de noviembre de 2026 a las 13:00 (hora de Madrid); confirmalo en la web oficial.",
       "requisitos": [
         "Proyecto artístico vinculado con la Península Ibérica.",
         "Quienes pasan la preselección van a una audición en francés en París."
@@ -16589,9 +16589,9 @@
       "beneficios": [
         "Residencia de 11 meses en la Casa de Velázquez."
       ],
-      "apertura": null,
-      "cierre": "2026-11-28",
-      "fechasEstimadas": true,
+      "apertura": "2026-10-19",
+      "cierre": "2026-11-27",
+      "fechasEstimadas": false,
       "periodicidad": "ANUAL",
       "url": "https://www.casadevelazquez.org/en/creation-artistique/appels/artists-in-residence-at-the-french-academy-in-madrid",
       "urlBases": null,
@@ -16601,7 +16601,7 @@
         "Madrid",
         "residencia"
       ],
-      "verificado": "2026-10-26"
+      "verificado": "2026-11-23"
     },
     {
       "id": "nl-jan-van-eyck-academie-2028",
@@ -17892,6 +17892,491 @@
         "artes escénicas"
       ],
       "verificado": "2026-11-09"
+    },
+    {
+      "id": "kr-jeonju-iff-2027",
+      "titulo": "Jeonju International Film Festival 2027 – Competencia Internacional",
+      "organizacion": "Jeonju International Film Festival",
+      "tipo": "FESTIVAL",
+      "disciplinas": [
+        "CINE"
+      ],
+      "pais": "KR",
+      "paisNombre": "Corea del Sur",
+      "ciudad": "Jeonju",
+      "provincia": "Jeolla del Norte",
+      "provinciasElegibles": [],
+      "continente": "ASIA",
+      "lat": 35.8242,
+      "lng": 127.148,
+      "alcance": "INTERNACIONAL",
+      "paisesElegibles": [
+        "*"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "ARTISTA",
+        "PRODUCTOR"
+      ],
+      "etapas": [
+        "ESTRENADO"
+      ],
+      "montoMax": null,
+      "moneda": "USD",
+      "costoInscripcion": 30,
+      "idiomas": [
+        "en"
+      ],
+      "resumen": "28ª edición del festival de cine independiente de Jeonju, del 28 de abril al 7 de mayo de 2027. La Competencia Internacional es para primeras o segundas películas de largometraje, con al menos estreno asiático. Un listado de convocatorias indica cierre el 11 de enero de 2027 y tarifa de 30 USD; confirmalo en FilmFreeway.",
+      "requisitos": [
+        "Primera o segunda película de largometraje del director (también para codirectores).",
+        "Al menos estreno asiático.",
+        "Subtítulos en inglés en el visionado si la película no es en inglés."
+      ],
+      "documentacion": [
+        "Inscripción por FilmFreeway."
+      ],
+      "beneficios": [
+        "Exhibición en el festival.",
+        "Premios de la Competencia Internacional."
+      ],
+      "apertura": null,
+      "cierre": "2027-01-11",
+      "fechasEstimadas": false,
+      "periodicidad": "ANUAL",
+      "url": "https://filmfreeway.com/JEONJUInternationalFilmFestival-1",
+      "urlBases": null,
+      "palabrasClave": [
+        "Jeonju",
+        "Corea",
+        "ópera prima",
+        "cine independiente"
+      ],
+      "verificado": "2026-11-23"
+    },
+    {
+      "id": "au-miff-melbourne-2027",
+      "titulo": "Melbourne International Film Festival (MIFF) 2027 – Inscripción de películas",
+      "organizacion": "Melbourne International Film Festival",
+      "tipo": "FESTIVAL",
+      "disciplinas": [
+        "CINE"
+      ],
+      "pais": "AU",
+      "paisNombre": "Australia",
+      "ciudad": "Melbourne",
+      "provincia": "Victoria",
+      "provinciasElegibles": [],
+      "continente": "OCEANIA",
+      "lat": -37.8136,
+      "lng": 144.9631,
+      "alcance": "INTERNACIONAL",
+      "paisesElegibles": [
+        "*"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "ARTISTA",
+        "PRODUCTOR"
+      ],
+      "etapas": [
+        "ESTRENADO"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": null,
+      "idiomas": [
+        "en"
+      ],
+      "resumen": "75ª edición del festival de cine de Melbourne, del 5 al 22 de agosto de 2027. Recibe cortos y largos por FilmFreeway. Un listado de convocatorias indica cierre el 16 de febrero de 2027 y aviso de selección el 22 de junio; confirmalo en el reglamento oficial.",
+      "requisitos": [
+        "No se aceptan películas presentadas antes a MIFF.",
+        "Requisitos de estreno según el reglamento."
+      ],
+      "documentacion": [
+        "Inscripción por FilmFreeway."
+      ],
+      "beneficios": [
+        "Exhibición en el festival.",
+        "Premios de las competencias."
+      ],
+      "apertura": null,
+      "cierre": "2027-02-16",
+      "fechasEstimadas": false,
+      "periodicidad": "ANUAL",
+      "url": "https://miff.com.au/submissions",
+      "urlBases": null,
+      "palabrasClave": [
+        "MIFF",
+        "Melbourne",
+        "Australia",
+        "festival de cine"
+      ],
+      "verificado": "2026-11-23"
+    },
+    {
+      "id": "ca-tiff-toronto-inscripcion",
+      "titulo": "Toronto International Film Festival (TIFF) – Inscripción de películas",
+      "organizacion": "TIFF",
+      "tipo": "FESTIVAL",
+      "disciplinas": [
+        "CINE"
+      ],
+      "pais": "CA",
+      "paisNombre": "Canadá",
+      "ciudad": "Toronto",
+      "provincia": "Ontario",
+      "provinciasElegibles": [],
+      "continente": "AMERICA_NORTE",
+      "lat": 43.6532,
+      "lng": -79.3832,
+      "alcance": "INTERNACIONAL",
+      "paisesElegibles": [
+        "*"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "ARTISTA",
+        "PRODUCTOR"
+      ],
+      "etapas": [
+        "ESTRENADO"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": null,
+      "idiomas": [
+        "en"
+      ],
+      "resumen": "Convocatoria del festival de cine de Toronto, que se hace en septiembre. Para la edición 2026 las inscripciones abrieron el 27 de febrero, con plazo temprano el 27 de marzo, solo por FilmFreeway. Las fechas de 2027 están proyectadas y el cierre final no está publicado.",
+      "requisitos": [
+        "Requisitos de estreno y formato según las bases de cada edición."
+      ],
+      "documentacion": [
+        "Inscripción por FilmFreeway."
+      ],
+      "beneficios": [
+        "Exhibición en el TIFF.",
+        "Premios del festival, entre ellos el Platform Award."
+      ],
+      "apertura": "2027-02-27",
+      "cierre": null,
+      "fechasEstimadas": true,
+      "periodicidad": "ANUAL",
+      "url": "https://tiff.net/submissions",
+      "urlBases": null,
+      "palabrasClave": [
+        "TIFF",
+        "Toronto",
+        "Canadá",
+        "festival de cine"
+      ],
+      "verificado": "2026-11-23"
+    },
+    {
+      "id": "tz-zanzibar-iff",
+      "titulo": "Zanzibar International Film Festival (ZIFF) – Inscripción de películas",
+      "organizacion": "Zanzibar International Film Festival",
+      "tipo": "FESTIVAL",
+      "disciplinas": [
+        "CINE"
+      ],
+      "pais": "TZ",
+      "paisNombre": "Tanzania",
+      "ciudad": "Stone Town",
+      "provincia": "Zanzíbar",
+      "provinciasElegibles": [],
+      "continente": "AFRICA",
+      "lat": -6.1659,
+      "lng": 39.2026,
+      "alcance": "INTERNACIONAL",
+      "paisesElegibles": [
+        "*"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "ARTISTA",
+        "PRODUCTOR"
+      ],
+      "etapas": [
+        "ESTRENADO"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": null,
+      "idiomas": [
+        "en"
+      ],
+      "resumen": "Festival de cine de los países del Índico, en Stone Town, con ficción, documental y animación. La edición 2026 fue del 24 al 28 de junio y recibió más de 400 películas de más de 100 países. En ediciones anteriores el plazo cerró a principios de mayo; la fecha de 2027 está proyectada.",
+      "requisitos": [
+        "Películas según el reglamento de cada edición."
+      ],
+      "documentacion": [
+        "Inscripción por FilmFreeway."
+      ],
+      "beneficios": [
+        "Exhibición en el festival.",
+        "Premios de las competencias."
+      ],
+      "apertura": null,
+      "cierre": "2027-05-05",
+      "fechasEstimadas": true,
+      "periodicidad": "ANUAL",
+      "url": "https://FilmFreeway.com/ZanzibarInternationalFilmFestival",
+      "urlBases": null,
+      "palabrasClave": [
+        "ZIFF",
+        "Zanzíbar",
+        "Tanzania",
+        "cine africano"
+      ],
+      "verificado": "2026-11-23"
+    },
+    {
+      "id": "eg-cairo-film-connection",
+      "titulo": "Cairo Film Connection – Proyectos árabes en desarrollo y posproducción",
+      "organizacion": "Cairo International Film Festival",
+      "tipo": "MERCADO",
+      "disciplinas": [
+        "CINE"
+      ],
+      "pais": "EG",
+      "paisNombre": "Egipto",
+      "ciudad": "El Cairo",
+      "provincia": "El Cairo",
+      "provinciasElegibles": [],
+      "continente": "AFRICA",
+      "lat": 30.0444,
+      "lng": 31.2357,
+      "alcance": "INTERNACIONAL",
+      "paisesElegibles": [
+        "*"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "ARTISTA",
+        "PRODUCTOR"
+      ],
+      "etapas": [
+        "DESARROLLO",
+        "POSTPRODUCCION"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": null,
+      "idiomas": [
+        "en",
+        "ar"
+      ],
+      "resumen": "Plataforma de coproducción del Festival de Cine de El Cairo para proyectos de cine del mundo árabe, con mentorías y premios. La 12ª edición abrió en mayo de 2026 dentro del festival del 11 al 20 de noviembre. En ciclos anteriores el plazo cerró en agosto; la fecha de 2027 está proyectada.",
+      "requisitos": [
+        "Proyectos de cine del mundo árabe, según las bases de cada edición."
+      ],
+      "documentacion": [
+        "Postulación en ciff.org.eg."
+      ],
+      "beneficios": [
+        "Reuniones con la industria y mentorías.",
+        "Premios que incluyen acceso a laboratorios y mercados internacionales."
+      ],
+      "apertura": null,
+      "cierre": "2027-08-10",
+      "fechasEstimadas": true,
+      "periodicidad": "ANUAL",
+      "url": "https://www.ciff.org.eg/en/media/news/ciff-opens-submissions-for-twelfth-edition-of-cairo-film-connection",
+      "urlBases": null,
+      "palabrasClave": [
+        "Cairo Film Connection",
+        "El Cairo",
+        "cine árabe",
+        "coproducción"
+      ],
+      "verificado": "2026-11-23"
+    },
+    {
+      "id": "hk-hkiff-51-inscripcion",
+      "titulo": "Hong Kong International Film Festival (HKIFF51) – Inscripción de cortos y largos",
+      "organizacion": "Hong Kong International Film Festival Society",
+      "tipo": "FESTIVAL",
+      "disciplinas": [
+        "CINE"
+      ],
+      "pais": "HK",
+      "paisNombre": "Hong Kong",
+      "ciudad": "Hong Kong",
+      "provincia": "Hong Kong",
+      "provinciasElegibles": [],
+      "continente": "ASIA",
+      "lat": 22.3193,
+      "lng": 114.1694,
+      "alcance": "INTERNACIONAL",
+      "paisesElegibles": [
+        "*"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "ARTISTA",
+        "PRODUCTOR"
+      ],
+      "etapas": [
+        "ESTRENADO"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": null,
+      "idiomas": [
+        "en"
+      ],
+      "resumen": "51ª edición del festival de cine de Hong Kong, del 16 al 29 de marzo de 2027. Recibe cortos y largos por la web del festival, FilmFreeway o correo postal hasta el 31 de diciembre de 2026, con aviso el 5 de marzo de 2027. Las películas rechazadas en años anteriores no se vuelven a considerar.",
+      "requisitos": [
+        "Películas no presentadas antes al HKIFF."
+      ],
+      "documentacion": [
+        "Inscripción en la web del festival, FilmFreeway o por correo."
+      ],
+      "beneficios": [
+        "Exhibición en el festival.",
+        "Premios de las competencias."
+      ],
+      "apertura": null,
+      "cierre": "2026-12-31",
+      "fechasEstimadas": false,
+      "periodicidad": "ANUAL",
+      "url": "https://asianfilmfestivals.com/2026/09/24/hong-kong-international-film-festival-call-for-entry-2027/",
+      "urlBases": null,
+      "palabrasClave": [
+        "HKIFF",
+        "Hong Kong",
+        "festival de cine",
+        "Asia"
+      ],
+      "verificado": "2026-11-23"
+    },
+    {
+      "id": "za-durban-iff-2027",
+      "titulo": "Durban International Film Festival (DIFF) 2027 – Inscripción de películas",
+      "organizacion": "Centre for Creative Arts – Universidad de KwaZulu-Natal",
+      "tipo": "FESTIVAL",
+      "disciplinas": [
+        "CINE"
+      ],
+      "pais": "ZA",
+      "paisNombre": "Sudáfrica",
+      "ciudad": "Durban",
+      "provincia": "KwaZulu-Natal",
+      "provinciasElegibles": [],
+      "continente": "AFRICA",
+      "lat": -29.8587,
+      "lng": 31.0218,
+      "alcance": "INTERNACIONAL",
+      "paisesElegibles": [
+        "*"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "ARTISTA",
+        "PRODUCTOR"
+      ],
+      "etapas": [
+        "ESTRENADO"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": null,
+      "idiomas": [
+        "en"
+      ],
+      "resumen": "48ª edición del festival de cine de Durban. Según su página de FilmFreeway, el plazo temprano vence el 23 de noviembre de 2026 y el regular el 15 de enero de 2027, con aviso el 4 de mayo. La competencia de largos es para ficción africana de 60 minutos o más; también se piden obras de otros países.",
+      "requisitos": [
+        "Sin exhibición previa en televisión, streaming o salas de Sudáfrica antes del festival."
+      ],
+      "documentacion": [
+        "Inscripción solo por FilmFreeway."
+      ],
+      "beneficios": [
+        "Exhibición en el festival.",
+        "Premios, incluido el de mejor corto habilitante para los Oscar."
+      ],
+      "apertura": null,
+      "cierre": "2027-01-15",
+      "fechasEstimadas": false,
+      "periodicidad": "ANUAL",
+      "url": "https://filmfreeway.com/DurbanFilmFest",
+      "urlBases": null,
+      "palabrasClave": [
+        "DIFF",
+        "Durban",
+        "Sudáfrica",
+        "cine africano"
+      ],
+      "verificado": "2026-11-23"
+    },
+    {
+      "id": "jp-tokyo-iff-inscripcion",
+      "titulo": "Tokyo International Film Festival – Inscripción de largometrajes",
+      "organizacion": "Tokyo International Film Festival",
+      "tipo": "FESTIVAL",
+      "disciplinas": [
+        "CINE"
+      ],
+      "pais": "JP",
+      "paisNombre": "Japón",
+      "ciudad": "Tokio",
+      "provincia": "Tokio",
+      "provinciasElegibles": [],
+      "continente": "ASIA",
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "alcance": "INTERNACIONAL",
+      "paisesElegibles": [
+        "*"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "ARTISTA",
+        "PRODUCTOR"
+      ],
+      "etapas": [
+        "ESTRENADO"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": null,
+      "idiomas": [
+        "en"
+      ],
+      "resumen": "Convocatoria de largometrajes del festival de cine de Tokio, que se hace a fines de octubre. Para la 39ª edición (2026) las inscripciones fueron del 7 de abril al 7 de julio. Las fechas de la 40ª edición (2027) están proyectadas.",
+      "requisitos": [
+        "Largometrajes según el reglamento de cada edición."
+      ],
+      "documentacion": [
+        "Inscripción según la convocatoria oficial."
+      ],
+      "beneficios": [
+        "Exhibición en el festival.",
+        "Premios de las competencias."
+      ],
+      "apertura": "2027-04-07",
+      "cierre": "2027-07-07",
+      "fechasEstimadas": true,
+      "periodicidad": "ANUAL",
+      "url": "https://tribune.net.ph/2026/05/26/tokyo-international-film-festival-opens-submissions-for-39th-edition",
+      "urlBases": null,
+      "palabrasClave": [
+        "Tokyo",
+        "TIFF",
+        "Japón",
+        "festival de cine"
+      ],
+      "verificado": "2026-11-23"
     }
   ]
 }
