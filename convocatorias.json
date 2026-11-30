@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-11-23",
+  "actualizado": "2026-11-30",
   "convocatorias": [
     {
       "id": "int-subsidios-ventanilla-permanente",
@@ -3751,7 +3751,7 @@
         "venecia",
         "biennale college"
       ],
-      "verificado": "2026-10-12"
+      "verificado": "2026-11-30"
     },
     {
       "id": "biennale-college-danza",
@@ -3816,7 +3816,7 @@
         "jóvenes",
         "venecia"
       ],
-      "verificado": "2026-10-11"
+      "verificado": "2026-11-30"
     },
     {
       "id": "edinburgh-festival-fringe-registro",
@@ -4422,7 +4422,7 @@
         "mercado",
         "desarrollo"
       ],
-      "verificado": "2026-10-26"
+      "verificado": "2026-11-30"
     },
     {
       "id": "clermont-ferrand-inscripcion",
@@ -4878,7 +4878,7 @@
         "en",
         "fr"
       ],
-      "resumen": "Festival de creación inmersiva de París (10ª edición: 21 al 25 de abril de 2027, Forum des images). Su competencia XR recibe obras VR, AR y de domo. Para 2025 la convocatoria cerró el 31 de diciembre de 2024 (prorrogada al 15 de enero) con tasa de 48 euros.",
+      "resumen": "Festival de creación inmersiva de París (10ª edición: 21 al 25 de abril de 2027, Forum des images). Su competencia XR recibe obras VR, AR y de domo. Para 2025 la convocatoria cerró el 31 de diciembre de 2024 (prorrogada al 15 de enero) con tasa de 48 euros. Para 2027 la convocatoria cierra el 22 de diciembre de 2026, con plazo temprano el 10 de diciembre, según un medio especializado; confirmalo en newimages-hub.com.",
       "requisitos": [
         "Obra XR terminada.",
         "Requisitos de estreno según reglamento."
@@ -4893,8 +4893,8 @@
         "Premios de la competencia XR."
       ],
       "apertura": "2026-09-01",
-      "cierre": "2026-12-31",
-      "fechasEstimadas": true,
+      "cierre": "2026-12-22",
+      "fechasEstimadas": false,
       "periodicidad": "ANUAL",
       "url": "https://newimages-hub.com/en",
       "urlBases": null,
@@ -4906,7 +4906,7 @@
         "festival",
         "domo"
       ],
-      "verificado": "2026-10-11"
+      "verificado": "2026-11-30"
     },
     {
       "id": "tadam-off-charleville-2027",
@@ -5273,7 +5273,7 @@
       "idiomas": [
         "en"
       ],
-      "resumen": "El Tribeca Festival (26ª edición: 3 al 12 de junio de 2027, Nueva York) abrió inscripciones para largos, cortos, videoclips, TV, creadores digitales, juegos, podcasts y Tribeca X. La sección Immersive no figura en el anuncio 2027.",
+      "resumen": "El Tribeca Festival (26ª edición: 3 al 12 de junio de 2027, Nueva York) abrió inscripciones para largos, cortos, videoclips, TV, creadores digitales, juegos, podcasts y Tribeca X. La sección Immersive no figura en el anuncio 2027. Según un listado de convocatorias, los largos se reciben hasta el 16 de diciembre de 2026 y los cortos hasta el 3 de febrero de 2027; Tribeca X figura con fecha 13 de enero de 2027.",
       "requisitos": [
         "Obras terminadas según cada categoría.",
         "Requisitos de estreno según el reglamento."
@@ -5299,7 +5299,7 @@
         "largometraje",
         "cortometraje"
       ],
-      "verificado": "2026-10-11"
+      "verificado": "2026-11-30"
     },
     {
       "id": "macdowell-fellowship",
@@ -5342,7 +5342,7 @@
       "idiomas": [
         "en"
       ],
-      "resumen": "Residencias de 2 a 8 semanas en New Hampshire (EE. UU.) para artistas de cualquier país en teatro, cine, interdisciplina, literatura, música, artes visuales y arquitectura. El ciclo primavera-verano 2027 cerró el 10 de septiembre de 2026. Tasa de 30 dólares.",
+      "resumen": "Residencias de 2 a 8 semanas en New Hampshire (EE. UU.) para artistas de cualquier país en teatro, cine, interdisciplina, literatura, música, artes visuales y arquitectura. El ciclo primavera-verano 2027 cerró el 10 de septiembre de 2026. Tasa de 30 dólares. Para las residencias de otoño 2027 a invierno 2028, la web oficial indica apertura el 19 de enero y cierre el 10 de febrero de 2027.",
       "requisitos": [
         "Artistas de cualquier país con trayectoria profesional.",
         "Una solicitud cada 24 meses."
@@ -5356,9 +5356,9 @@
         "Estudio privado, alojamiento y comidas.",
         "Estipendio de hasta 1.500 USD y ayuda de viaje según necesidad."
       ],
-      "apertura": "2027-01-15",
+      "apertura": "2027-01-19",
       "cierre": "2027-02-10",
-      "fechasEstimadas": true,
+      "fechasEstimadas": false,
       "periodicidad": "SEMESTRAL",
       "url": "https://www.macdowell.org/apply/apply-for-fellowship",
       "urlBases": null,
@@ -5369,7 +5369,7 @@
         "cine",
         "interdisciplina"
       ],
-      "verificado": "2026-10-11"
+      "verificado": "2026-11-30"
     },
     {
       "id": "banff-musical-theatre-dancers-intensive",
@@ -6036,7 +6036,7 @@
         "premio",
         "arte y sociedad"
       ],
-      "verificado": "2026-10-12"
+      "verificado": "2026-11-30"
     },
     {
       "id": "ouaga-stories-lab",
@@ -14593,7 +14593,7 @@
     },
     {
       "id": "bo-fitcruz-2027",
-      "titulo": "Festival Internacional de Teatro «Santa Cruz de la Sierra» 2027 – Convocatoria internacional",
+      "titulo": "Festival Internacional de Teatro «Santa Cruz de la Sierra» – Convocatoria internacional",
       "organizacion": "Asociación Pro Arte y Cultura (APAC)",
       "tipo": "FESTIVAL",
       "disciplinas": [
@@ -14630,7 +14630,7 @@
         "es",
         "en"
       ],
-      "resumen": "Festival bienal de APAC en Santa Cruz de la Sierra, del 9 al 18 de abril de 2027. Recibe espectáculos de grupos de todo el mundo, de cualquier género teatral y de artes escénicas. La convocatoria cierra el 29 de noviembre de 2026 y las invitaciones salen hasta el 15 de enero de 2027.",
+      "resumen": "Festival bienal de APAC en Santa Cruz de la Sierra, del 9 al 18 de abril de 2027. Recibe espectáculos de grupos de todo el mundo, de cualquier género teatral y de artes escénicas. La convocatoria cierra el 29 de noviembre de 2026 y las invitaciones salen hasta el 15 de enero de 2027. La convocatoria para la edición 2027 cerró el 29 de noviembre de 2026; como el festival es bienal, la fecha de la edición 2029 está proyectada.",
       "requisitos": [
         "Obra estrenada y presentada en cartelera antes del cierre.",
         "Preferencia por elencos de menos de 5 personas, contando técnicos y productores.",
@@ -14646,8 +14646,8 @@
         "Entradas de cortesía y con descuento según el origen del grupo."
       ],
       "apertura": null,
-      "cierre": "2026-11-29",
-      "fechasEstimadas": false,
+      "cierre": "2028-11-29",
+      "fechasEstimadas": true,
       "periodicidad": "BIENAL",
       "url": "https://festivalesapac.com/convocatoria-festival-internacional-de-teatro-santa-cruz-de-la-sierra-2027/",
       "urlBases": "https://festivalesapac.com/open-call-intenational-theater-festival-2027/",
@@ -14658,7 +14658,7 @@
         "festival de teatro",
         "convocatoria internacional"
       ],
-      "verificado": "2026-10-11"
+      "verificado": "2026-11-30"
     },
     {
       "id": "cr-shorts-costa-rica-2027",
@@ -16576,7 +16576,7 @@
         "fr",
         "es"
       ],
-      "resumen": "Residencia de 11 meses en Madrid desde septiembre, con 12 plazas en la última ronda. No hay requisito de nacionalidad, pero el proyecto tiene que vincularse con la Península Ibérica. Para 2026-2027 el plazo cerró el 28 de noviembre de 2025; la fecha de la ronda 2027-2028 está proyectada. Para 2027-2028 un listado de becas indica postulación del 19 de octubre al 27 de noviembre de 2026 a las 13:00 (hora de Madrid); confirmalo en la web oficial.",
+      "resumen": "Residencia de 11 meses en Madrid desde septiembre, con 12 plazas en la última ronda. No hay requisito de nacionalidad, pero el proyecto tiene que vincularse con la Península Ibérica. Para 2026-2027 el plazo cerró el 28 de noviembre de 2025; la fecha de la ronda 2027-2028 está proyectada. Para 2027-2028 un listado de becas indica postulación del 19 de octubre al 27 de noviembre de 2026 a las 13:00 (hora de Madrid); confirmalo en la web oficial. El plazo para 2027-2028 ya cerró; las fechas de la ronda 2028-2029 están proyectadas.",
       "requisitos": [
         "Proyecto artístico vinculado con la Península Ibérica.",
         "Quienes pasan la preselección van a una audición en francés en París."
@@ -16589,9 +16589,9 @@
       "beneficios": [
         "Residencia de 11 meses en la Casa de Velázquez."
       ],
-      "apertura": "2026-10-19",
-      "cierre": "2026-11-27",
-      "fechasEstimadas": false,
+      "apertura": "2027-10-19",
+      "cierre": "2027-11-27",
+      "fechasEstimadas": true,
       "periodicidad": "ANUAL",
       "url": "https://www.casadevelazquez.org/en/creation-artistique/appels/artists-in-residence-at-the-french-academy-in-madrid",
       "urlBases": null,
@@ -16601,7 +16601,7 @@
         "Madrid",
         "residencia"
       ],
-      "verificado": "2026-11-23"
+      "verificado": "2026-11-30"
     },
     {
       "id": "nl-jan-van-eyck-academie-2028",
@@ -16823,7 +16823,7 @@
       "idiomas": [
         "en"
       ],
-      "resumen": "Laboratorio para proyectos de narrativa inmersiva que se hace del 6 al 11 de marzo de 2027. Los proyectos tienen que tener al menos dos integrantes creativos. La postulación cierra el 25 de noviembre de 2026.",
+      "resumen": "Laboratorio para proyectos de narrativa inmersiva que se hace del 6 al 11 de marzo de 2027. Los proyectos tienen que tener al menos dos integrantes creativos. La postulación cierra el 25 de noviembre de 2026. El plazo para 2027 ya cerró; la fecha de la próxima edición está proyectada.",
       "requisitos": [
         "Proyecto inmersivo con al menos dos integrantes creativos."
       ],
@@ -16834,8 +16834,8 @@
         "Participación en el laboratorio en Tesalónica."
       ],
       "apertura": null,
-      "cierre": "2026-11-25",
-      "fechasEstimadas": false,
+      "cierre": "2027-11-25",
+      "fechasEstimadas": true,
       "periodicidad": "ANUAL",
       "url": "https://www.filmfestival.gr",
       "urlBases": null,
@@ -16846,7 +16846,7 @@
         "inmersivo",
         "laboratorio"
       ],
-      "verificado": "2026-10-26"
+      "verificado": "2026-11-30"
     },
     {
       "id": "larioja-salon-nacional-artes-visuales",
@@ -17362,7 +17362,7 @@
     },
     {
       "id": "es-premios-quirino-2027",
-      "titulo": "Premios Quirino 2027 – Inscripción de obras de animación iberoamericana",
+      "titulo": "Premios Quirino – Inscripción de obras de animación iberoamericana",
       "organizacion": "Premios Quirino de la Animación Iberoamericana",
       "tipo": "PREMIO",
       "disciplinas": [
@@ -17418,7 +17418,7 @@
       "idiomas": [
         "es"
       ],
-      "resumen": "Décima edición de los premios de animación de 23 países iberoamericanos, con gala el 23 de abril de 2027 en Santa Cruz de Tenerife. La inscripción de obras se hace solo por Festhome y cierra el 25 de noviembre de 2026. Las obras preseleccionadas se anuncian el 2 de febrero de 2027. La animación de videojuegos tiene un comité de preselección propio.",
+      "resumen": "Décima edición de los premios de animación de 23 países iberoamericanos, con gala el 23 de abril de 2027 en Santa Cruz de Tenerife. La inscripción de obras se hace solo por Festhome y cierra el 25 de noviembre de 2026. Las obras preseleccionadas se anuncian el 2 de febrero de 2027. La animación de videojuegos tiene un comité de preselección propio. La inscripción para la décima edición cerró el 25 de noviembre de 2026; la fecha de la próxima está proyectada.",
       "requisitos": [
         "Obras de animación de países iberoamericanos, según las bases de la décima edición."
       ],
@@ -17430,8 +17430,8 @@
         "Exhibición y difusión en el mercado de coproducción de los premios."
       ],
       "apertura": null,
-      "cierre": "2026-11-25",
-      "fechasEstimadas": false,
+      "cierre": "2027-11-25",
+      "fechasEstimadas": true,
       "periodicidad": "ANUAL",
       "url": "https://rtvc.es/premios-quirino-abren-convocatoria-decima-edicion-24-octubre-2026/",
       "urlBases": null,
@@ -17442,7 +17442,7 @@
         "Tenerife",
         "videojuegos"
       ],
-      "verificado": "2026-11-09"
+      "verificado": "2026-11-30"
     },
     {
       "id": "br-mostra-tiradentes-inscricao",
@@ -18377,6 +18377,514 @@
         "festival de cine"
       ],
       "verificado": "2026-11-23"
+    },
+    {
+      "id": "us-ucross-residencia",
+      "titulo": "Ucross – Residencia de artistas (convocatoria otoño 2027)",
+      "organizacion": "Ucross Foundation",
+      "tipo": "RESIDENCIA",
+      "disciplinas": [
+        "MULTIDISCIPLINA",
+        "ARTES_VISUALES",
+        "MUSICA"
+      ],
+      "pais": "US",
+      "paisNombre": "Estados Unidos",
+      "ciudad": "Clearmont",
+      "provincia": "Wyoming",
+      "provinciasElegibles": [],
+      "continente": "AMERICA_NORTE",
+      "lat": 44.6383,
+      "lng": -106.3825,
+      "alcance": "INTERNACIONAL",
+      "paisesElegibles": [
+        "*"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "ARTISTA"
+      ],
+      "etapas": [
+        "DESARROLLO"
+      ],
+      "montoMax": null,
+      "moneda": "USD",
+      "costoInscripcion": 40,
+      "idiomas": [
+        "en"
+      ],
+      "resumen": "Residencia en un rancho de Wyoming para artistas de todas las disciplinas. La convocatoria para otoño 2027 (agosto a principios de diciembre) abrió el 1 de noviembre de 2026 y cierra el 15 de enero de 2027 a las 23:59 (hora de Montaña). La tarifa es de 40 USD; las becas para artistas y escritores nativos americanos no pagan.",
+      "requisitos": [
+        "Artistas de cualquier disciplina, según las bases de Ucross."
+      ],
+      "documentacion": [
+        "Postulación en Submittable."
+      ],
+      "beneficios": [
+        "Residencia con alojamiento y estudio en Ucross."
+      ],
+      "apertura": "2026-11-01",
+      "cierre": "2027-01-15",
+      "fechasEstimadas": false,
+      "periodicidad": "ANUAL",
+      "url": "https://ucrossfoundation.submittable.com/",
+      "urlBases": null,
+      "palabrasClave": [
+        "Ucross",
+        "Wyoming",
+        "residencia",
+        "Estados Unidos"
+      ],
+      "verificado": "2026-11-30"
+    },
+    {
+      "id": "gb-cove-park-residencias-2027-2028",
+      "titulo": "Cove Park – Awarded Residencies 2027-2028",
+      "organizacion": "Cove Park (con apoyo de Creative Scotland)",
+      "tipo": "RESIDENCIA",
+      "disciplinas": [
+        "MULTIDISCIPLINA"
+      ],
+      "pais": "GB",
+      "paisNombre": "Reino Unido",
+      "ciudad": "Cove",
+      "provincia": "Escocia",
+      "provinciasElegibles": [],
+      "continente": "EUROPA",
+      "lat": 56.0067,
+      "lng": -4.8636,
+      "alcance": "INTERNACIONAL",
+      "paisesElegibles": [
+        "GB",
+        "AR",
+        "BO",
+        "BR",
+        "CL",
+        "CO",
+        "EC",
+        "GY",
+        "PY",
+        "PE",
+        "SR",
+        "UY",
+        "VE",
+        "BZ",
+        "CR",
+        "SV",
+        "GT",
+        "HN",
+        "NI",
+        "PA"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "ARTISTA",
+        "COLECTIVO"
+      ],
+      "etapas": [
+        "DESARROLLO"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": null,
+      "idiomas": [
+        "en"
+      ],
+      "resumen": "Residencias de dos semanas a tres meses, entre mayo de 2027 y diciembre de 2028, en Cove Park (Escocia), para investigación, desarrollo creativo y producción. Según On the Move está abierta a artistas, colectivos y grupos de Escocia, el Reino Unido y Centro y Sudamérica (otra fuente la describe como internacional). El plazo cierra el 11 de diciembre de 2026 y los resultados salen el 12 de febrero de 2027; confirmalo en covepark.org.",
+      "requisitos": [
+        "Artistas, colectivos o grupos colaborativos con base en Escocia, el Reino Unido o Centro y Sudamérica (según la convocatoria)."
+      ],
+      "documentacion": [
+        "Formulario en línea de Cove Park."
+      ],
+      "beneficios": [
+        "Residencia con tiempo y espacio para investigar y producir."
+      ],
+      "apertura": null,
+      "cierre": "2026-12-11",
+      "fechasEstimadas": false,
+      "periodicidad": "ANUAL",
+      "url": "https://on-the-move.org/news/cove-park-residency-2027-2028-artists-scotland-uk-central-and-south-america-and-diasporas-uk",
+      "urlBases": null,
+      "palabrasClave": [
+        "Cove Park",
+        "Escocia",
+        "residencia",
+        "Sudamérica",
+        "Centroamérica"
+      ],
+      "verificado": "2026-11-30"
+    },
+    {
+      "id": "fr-laval-virtual-awards-2027",
+      "titulo": "Laval Virtual Awards 2027 – Premios a proyectos de realidad virtual, aumentada e IA",
+      "organizacion": "Laval Virtual",
+      "tipo": "PREMIO",
+      "disciplinas": [
+        "INMERSIVO",
+        "ARTES_DIGITALES"
+      ],
+      "pais": "FR",
+      "paisNombre": "Francia",
+      "ciudad": "Laval",
+      "provincia": "País del Loira",
+      "provinciasElegibles": [],
+      "continente": "EUROPA",
+      "lat": 48.0707,
+      "lng": -0.7734,
+      "alcance": "INTERNACIONAL",
+      "paisesElegibles": [
+        "*"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "ARTISTA",
+        "PRODUCTOR",
+        "INSTITUCION"
+      ],
+      "etapas": [
+        "PRODUCCION",
+        "ESTRENADO"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": 0,
+      "idiomas": [
+        "en"
+      ],
+      "resumen": "Premios de Laval Virtual en siete categorías de VR, AR e IA. La postulación es gratuita, está abierta a proyectos desarrollados entre enero de 2026 y abril de 2027 y cierra el 29 de enero de 2027.",
+      "requisitos": [
+        "Proyecto desarrollado entre enero de 2026 y abril de 2027."
+      ],
+      "documentacion": [
+        "Postulación en línea en laval-virtual.com."
+      ],
+      "beneficios": [
+        "Premios y visibilidad en Laval Virtual."
+      ],
+      "apertura": null,
+      "cierre": "2027-01-29",
+      "fechasEstimadas": false,
+      "periodicidad": "ANUAL",
+      "url": "https://laval-virtual.com/en/laval-virtual-awards-call/",
+      "urlBases": null,
+      "palabrasClave": [
+        "Laval Virtual",
+        "VR",
+        "AR",
+        "XR",
+        "premio"
+      ],
+      "verificado": "2026-11-30"
+    },
+    {
+      "id": "us-yaddo-residencia",
+      "titulo": "Yaddo – Residencias para artistas (convocatoria de enero)",
+      "organizacion": "Yaddo",
+      "tipo": "RESIDENCIA",
+      "disciplinas": [
+        "MULTIDISCIPLINA",
+        "ARTES_VISUALES",
+        "MUSICA",
+        "PERFORMANCE"
+      ],
+      "pais": "US",
+      "paisNombre": "Estados Unidos",
+      "ciudad": "Saratoga Springs",
+      "provincia": "Nueva York",
+      "provinciasElegibles": [],
+      "continente": "AMERICA_NORTE",
+      "lat": 43.0831,
+      "lng": -73.7846,
+      "alcance": "INTERNACIONAL",
+      "paisesElegibles": [
+        "*"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "ARTISTA"
+      ],
+      "etapas": [
+        "DESARROLLO"
+      ],
+      "montoMax": null,
+      "moneda": "USD",
+      "costoInscripcion": 35,
+      "idiomas": [
+        "en"
+      ],
+      "resumen": "Residencias en Saratoga Springs para artistas de distintas disciplinas. La convocatoria de enero cubre residencias de mayo a marzo del año siguiente; en ciclos recientes cerró el 5 o 6 de enero y el portal abre a mediados de noviembre. La tarifa es de 35 USD, con exenciones a pedido. La fecha de 2027 está proyectada.",
+      "requisitos": [
+        "Se puede postular un año calendario sí y uno no."
+      ],
+      "documentacion": [
+        "Postulación en yaddo.slideroom.com."
+      ],
+      "beneficios": [
+        "Residencia con alojamiento, comidas y estudio."
+      ],
+      "apertura": null,
+      "cierre": "2027-01-05",
+      "fechasEstimadas": true,
+      "periodicidad": "ANUAL",
+      "url": "https://yaddo.org",
+      "urlBases": null,
+      "palabrasClave": [
+        "Yaddo",
+        "residencia",
+        "Nueva York",
+        "Estados Unidos"
+      ],
+      "verificado": "2026-11-30"
+    },
+    {
+      "id": "us-headlands-artist-in-residence",
+      "titulo": "Headlands Center for the Arts – Artist in Residence",
+      "organizacion": "Headlands Center for the Arts",
+      "tipo": "RESIDENCIA",
+      "disciplinas": [
+        "MULTIDISCIPLINA",
+        "ARTES_VISUALES",
+        "PERFORMANCE"
+      ],
+      "pais": "US",
+      "paisNombre": "Estados Unidos",
+      "ciudad": "Sausalito",
+      "provincia": "California",
+      "provinciasElegibles": [],
+      "continente": "AMERICA_NORTE",
+      "lat": 37.8324,
+      "lng": -122.5236,
+      "alcance": "INTERNACIONAL",
+      "paisesElegibles": [
+        "*"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "ARTISTA"
+      ],
+      "etapas": [
+        "DESARROLLO"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": null,
+      "idiomas": [
+        "en"
+      ],
+      "resumen": "Residencias en los Marin Headlands, frente a San Francisco. La convocatoria para 2027 fue del 1 de abril al 1 de junio de 2026. Headlands anunció que la de 2028 abre en abril de 2027; las fechas exactas están proyectadas.",
+      "requisitos": [
+        "Artistas según las bases de cada convocatoria."
+      ],
+      "documentacion": [
+        "Postulación en línea en headlands.org."
+      ],
+      "beneficios": [
+        "Residencia con estudio en Headlands."
+      ],
+      "apertura": "2027-04-01",
+      "cierre": "2027-06-01",
+      "fechasEstimadas": true,
+      "periodicidad": "ANUAL",
+      "url": "https://www.headlands.org/programs/",
+      "urlBases": null,
+      "palabrasClave": [
+        "Headlands",
+        "California",
+        "residencia",
+        "San Francisco"
+      ],
+      "verificado": "2026-11-30"
+    },
+    {
+      "id": "us-djerassi-resident-artists",
+      "titulo": "Djerassi Resident Artists Program – Residencias",
+      "organizacion": "Djerassi Resident Artists Program",
+      "tipo": "RESIDENCIA",
+      "disciplinas": [
+        "MULTIDISCIPLINA",
+        "ARTES_VISUALES",
+        "MUSICA",
+        "DANZA"
+      ],
+      "pais": "US",
+      "paisNombre": "Estados Unidos",
+      "ciudad": "Woodside",
+      "provincia": "California",
+      "provinciasElegibles": [],
+      "continente": "AMERICA_NORTE",
+      "lat": 37.4299,
+      "lng": -122.2539,
+      "alcance": "INTERNACIONAL",
+      "paisesElegibles": [
+        "*"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "ARTISTA"
+      ],
+      "etapas": [
+        "DESARROLLO"
+      ],
+      "montoMax": null,
+      "moneda": "USD",
+      "costoInscripcion": null,
+      "idiomas": [
+        "en"
+      ],
+      "resumen": "Residencias en las montañas de Santa Cruz, California. La convocatoria para la temporada 2027 cerró el 9 de octubre de 2026, después de una prórroga. La fecha de la temporada 2028 está proyectada; la tarifa varía según la fuente (35 a 50 USD).",
+      "requisitos": [
+        "Artistas según las bases de cada temporada."
+      ],
+      "documentacion": [
+        "Postulación según las pautas de djerassi.org."
+      ],
+      "beneficios": [
+        "Residencia con alojamiento y estudio."
+      ],
+      "apertura": null,
+      "cierre": "2027-10-09",
+      "fechasEstimadas": true,
+      "periodicidad": "ANUAL",
+      "url": "https://djerassi.org/apply/application-guidelines/",
+      "urlBases": null,
+      "palabrasClave": [
+        "Djerassi",
+        "California",
+        "residencia"
+      ],
+      "verificado": "2026-11-30"
+    },
+    {
+      "id": "fr-cannes-competencia-inmersiva",
+      "titulo": "Festival de Cannes – Competencia Inmersiva",
+      "organizacion": "Festival de Cannes",
+      "tipo": "FESTIVAL",
+      "disciplinas": [
+        "INMERSIVO",
+        "ARTES_DIGITALES"
+      ],
+      "pais": "FR",
+      "paisNombre": "Francia",
+      "ciudad": "Cannes",
+      "provincia": "Provenza-Alpes-Costa Azul",
+      "provinciasElegibles": [],
+      "continente": "EUROPA",
+      "lat": 43.5528,
+      "lng": 7.0174,
+      "alcance": "INTERNACIONAL",
+      "paisesElegibles": [
+        "*"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "ARTISTA",
+        "PRODUCTOR"
+      ],
+      "etapas": [
+        "ESTRENADO"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": null,
+      "idiomas": [
+        "en",
+        "fr"
+      ],
+      "resumen": "Competencia de obras inmersivas del Festival de Cannes, creada en 2024. La 80ª edición del festival será del 11 al 22 de mayo de 2027. La convocatoria de 2026 abrió en enero; las fechas de 2027 todavía no están publicadas.",
+      "requisitos": [
+        "Obras inmersivas según el reglamento de cada edición."
+      ],
+      "documentacion": [
+        "Postulación en competitionimmersive.festival-cannes.com."
+      ],
+      "beneficios": [
+        "Exhibición en el Festival de Cannes.",
+        "Premio de la Competencia Inmersiva."
+      ],
+      "apertura": null,
+      "cierre": null,
+      "fechasEstimadas": true,
+      "periodicidad": "ANUAL",
+      "url": "https://competitionimmersive.festival-cannes.com/en/",
+      "urlBases": null,
+      "palabrasClave": [
+        "Cannes",
+        "inmersivo",
+        "XR",
+        "VR",
+        "festival"
+      ],
+      "verificado": "2026-11-30"
+    },
+    {
+      "id": "gr-tidf-competencia-inmersiva-2027",
+      "titulo": "Thessaloniki Documentary Festival 2027 – Competencia Inmersiva",
+      "organizacion": "Thessaloniki International Film Festival",
+      "tipo": "FESTIVAL",
+      "disciplinas": [
+        "INMERSIVO",
+        "ARTES_DIGITALES"
+      ],
+      "pais": "GR",
+      "paisNombre": "Grecia",
+      "ciudad": "Tesalónica",
+      "provincia": "Macedonia Central",
+      "provinciasElegibles": [],
+      "continente": "EUROPA",
+      "lat": 40.6401,
+      "lng": 22.9444,
+      "alcance": "INTERNACIONAL",
+      "paisesElegibles": [
+        "*"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "ARTISTA",
+        "PRODUCTOR"
+      ],
+      "etapas": [
+        "ESTRENADO"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": 0,
+      "idiomas": [
+        "en"
+      ],
+      "resumen": "Competencia internacional de obras inmersivas, XR, AR y VR del 29º Festival de Documentales de Tesalónica (4 al 14 de marzo de 2027). La inscripción de proyectos inmersivos es gratuita y cierra el 8 de enero de 2027, según la convocatoria oficial.",
+      "requisitos": [
+        "Obras inmersivas, XR, AR o VR según el reglamento."
+      ],
+      "documentacion": [
+        "Postulación en la página de convocatorias de filmfestival.gr."
+      ],
+      "beneficios": [
+        "Exhibición en el festival.",
+        "Premio de la Competencia Inmersiva."
+      ],
+      "apertura": null,
+      "cierre": "2027-01-08",
+      "fechasEstimadas": false,
+      "periodicidad": "ANUAL",
+      "url": "https://filmfestival.gr/newsroom/news/29tidfcallforentries/",
+      "urlBases": null,
+      "palabrasClave": [
+        "Tesalónica",
+        "documental",
+        "inmersivo",
+        "XR",
+        "VR"
+      ],
+      "verificado": "2026-11-30"
     }
   ]
 }
