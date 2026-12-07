@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-07",
   "convocatorias": [
     {
       "id": "int-subsidios-ventanilla-permanente",
@@ -1473,7 +1473,7 @@
         "es",
         "en"
       ],
-      "resumen": "Encuentro de programadores internacionales durante el festival Santiago a Mil (enero). Las bases de Platea 27 dan 200 cupos para programadores y 60 para compañías programadas. Hubo preventa con 50% de descuento hasta el 1 de diciembre de 2026.",
+      "resumen": "Encuentro de programadores internacionales durante el festival Santiago a Mil (enero). Las bases de Platea 27 dan 200 cupos para programadores y 60 para compañías programadas. Hubo preventa con 50% de descuento hasta el 1 de diciembre de 2026. El plazo de este ciclo ya pasó; la fecha del próximo está proyectada.",
       "requisitos": [
         "Programadores con experiencia en programación internacional.",
         "Compañías: tener obra en la programación oficial."
@@ -1487,8 +1487,8 @@
         "Encuentros de negocio y networking."
       ],
       "apertura": null,
-      "cierre": "2026-12-01",
-      "fechasEstimadas": false,
+      "cierre": "2027-12-01",
+      "fechasEstimadas": true,
       "periodicidad": "ANUAL",
       "url": "https://teatroamil.cl",
       "urlBases": "https://teatroamil.cl/static/platea2025/docs/Bases-Platea27.pdf",
@@ -1499,7 +1499,7 @@
         "gira",
         "showcase"
       ],
-      "verificado": "2026-10-11"
+      "verificado": "2026-12-07"
     },
     {
       "id": "gam-convocatoria-nacional-2027-2028",
@@ -2796,7 +2796,7 @@
       "idiomas": [
         "es"
       ],
-      "resumen": "Festival de cine en español (30ª edición: 26 de febrero al 7 de marzo de 2027). Inscripción por Festhome. Cierre el 8 de noviembre de 2026 para documentales, cortos y Cinema Cocina; y el 2 de diciembre de 2026 para Sección Oficial, ZonaZine y América, América.",
+      "resumen": "Festival de cine en español (30ª edición: 26 de febrero al 7 de marzo de 2027). Inscripción por Festhome. Cierre el 8 de noviembre de 2026 para documentales, cortos y Cinema Cocina; y el 2 de diciembre de 2026 para Sección Oficial, ZonaZine y América, América. El plazo de este ciclo ya pasó; la fecha del próximo está proyectada.",
       "requisitos": [
         "Películas en español (o de Iberoamérica según sección).",
         "Cumplir requisitos de estreno de cada sección.",
@@ -2811,8 +2811,8 @@
         "Exhibición y premios Biznaga."
       ],
       "apertura": null,
-      "cierre": "2026-12-02",
-      "fechasEstimadas": false,
+      "cierre": "2027-12-02",
+      "fechasEstimadas": true,
       "periodicidad": "ANUAL",
       "url": "https://festivaldemalaga.com",
       "urlBases": null,
@@ -2823,7 +2823,7 @@
         "cortometraje",
         "iberoamérica"
       ],
-      "verificado": "2026-10-11"
+      "verificado": "2026-12-07"
     },
     {
       "id": "ikusmira-berriak",
@@ -3149,7 +3149,7 @@
         "es",
         "it"
       ],
-      "resumen": "Fondo de la UE para que productoras independientes europeas desarrollen una cartera de 3 a 5 obras audiovisuales y, opcionalmente, un corto de talento emergente. Convocatoria CREA-MEDIA-2027-DEVSLATE: abre el 30 de septiembre y cierra el 1 de diciembre de 2026 (presupuesto total 22,4 millones de euros).",
+      "resumen": "Fondo de la UE para que productoras independientes europeas desarrollen una cartera de 3 a 5 obras audiovisuales y, opcionalmente, un corto de talento emergente. Convocatoria CREA-MEDIA-2027-DEVSLATE: abre el 30 de septiembre y cierra el 1 de diciembre de 2026 (presupuesto total 22,4 millones de euros). El plazo de este ciclo ya pasó; las fechas del próximo están proyectadas.",
       "requisitos": [
         "Productora audiovisual independiente con sede en un país de Europa Creativa MEDIA.",
         "Experiencia previa demostrable (obra distribuida internacionalmente)."
@@ -3163,9 +3163,9 @@
       "beneficios": [
         "Subvención a tanto alzado para desarrollo de la cartera."
       ],
-      "apertura": "2026-09-30",
-      "cierre": "2026-12-01",
-      "fechasEstimadas": false,
+      "apertura": "2027-09-30",
+      "cierre": "2027-12-01",
+      "fechasEstimadas": true,
       "periodicidad": "ANUAL",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal",
       "urlBases": null,
@@ -3176,7 +3176,7 @@
         "europa creativa",
         "media"
       ],
-      "verificado": "2026-10-11"
+      "verificado": "2026-12-07"
     },
     {
       "id": "creative-europe-media-co-development",
@@ -5012,7 +5012,7 @@
       "idiomas": [
         "en"
       ],
-      "resumen": "Residencias de unas cinco semanas en la costa de Liguria, Italia, para artistas y humanistas. Plazos: 1 de diciembre de 2026 (otoño 2027) y 11 de marzo de 2027 (primavera 2028). Hay tasa de solicitud.",
+      "resumen": "Residencias de unas cinco semanas en la costa de Liguria, Italia, para artistas y humanistas. Plazos: 1 de diciembre de 2026 (otoño 2027) y 11 de marzo de 2027 (primavera 2028). Hay tasa de solicitud. El plazo del 1 de diciembre de 2026 ya pasó; la fecha de la próxima ronda semestral está proyectada.",
       "requisitos": [
         "Trayectoria profesional demostrable.",
         "No estar cursando un programa de grado.",
@@ -5028,8 +5028,8 @@
         "Alojamiento, comidas y estudio sin costo durante la residencia."
       ],
       "apertura": null,
-      "cierre": "2026-12-01",
-      "fechasEstimadas": false,
+      "cierre": "2027-06-01",
+      "fechasEstimadas": true,
       "periodicidad": "SEMESTRAL",
       "url": "https://www.bfny.org",
       "urlBases": null,
@@ -5039,7 +5039,7 @@
         "escritura",
         "creación"
       ],
-      "verificado": "2026-10-11"
+      "verificado": "2026-12-07"
     },
     {
       "id": "bellagio-center-residencia",
@@ -7106,7 +7106,7 @@
         "premio adquisición",
         "Andreani"
       ],
-      "verificado": "2026-10-11"
+      "verificado": "2026-12-07"
     },
     {
       "id": "fundacion-williams-subsidios-nueva-opera",
@@ -8397,7 +8397,7 @@
         "teatro",
         "Estrella de Mar"
       ],
-      "verificado": "2026-10-26"
+      "verificado": "2026-12-07"
     },
     {
       "id": "pba-fiesta-provincial-teatro-buenos-aires",
@@ -8604,7 +8604,7 @@
         "cortometraje",
         "largometraje"
       ],
-      "verificado": "2026-10-11"
+      "verificado": "2026-12-07"
     },
     {
       "id": "rosario-comedia-municipal-norberto-campos",
@@ -9977,7 +9977,7 @@
         "Fiesta Nacional del Teatro",
         "Córdoba"
       ],
-      "verificado": "2026-10-19"
+      "verificado": "2026-12-07"
     },
     {
       "id": "cordoba-ficic-cosquin-inscripcion",
@@ -10045,7 +10045,7 @@
         "cortometraje",
         "Movibeta"
       ],
-      "verificado": "2026-10-11"
+      "verificado": "2026-12-07"
     },
     {
       "id": "cordoba-municipal-featec",
@@ -11364,7 +11364,7 @@
       "idiomas": [
         "es"
       ],
-      "resumen": "Certamen musical de la Municipalidad de Neuquén que elige artistas y bandas locales para tocar en la Fiesta de la Confluencia. Para la edición 2026 la inscripción estuvo abierta hasta el 22 de diciembre de 2025. Fecha de cierre proyectada para la edición 2027.",
+      "resumen": "Certamen musical de la Municipalidad de Neuquén que elige artistas y bandas locales para tocar en la Fiesta de la Confluencia. Para la edición 2026 la inscripción estuvo abierta hasta el 22 de diciembre de 2025. Fecha de cierre proyectada para la edición 2027. Para 2027 la inscripción va del 21 de noviembre al 20 de diciembre de 2026; los 12 preseleccionados se conocen el 5 de enero y tocan el 16 y 17 de enero de 2027 en el Parque Jaime de Nevares. Ocho ganadores cobran $800.000 cada uno.",
       "requisitos": [
         "Artistas o bandas de la región (ver bases).",
         "Inscripción online en el plazo."
@@ -11376,9 +11376,9 @@
       "beneficios": [
         "Tocar en el escenario de la Fiesta de la Confluencia."
       ],
-      "apertura": null,
-      "cierre": "2026-12-22",
-      "fechasEstimadas": true,
+      "apertura": "2026-11-21",
+      "cierre": "2026-12-20",
+      "fechasEstimadas": false,
       "periodicidad": "ANUAL",
       "url": "https://www.neuquencapital.gov.ar",
       "urlBases": null,
@@ -11389,7 +11389,7 @@
         "Neuquén",
         "concurso"
       ],
-      "verificado": "2026-10-26"
+      "verificado": "2026-12-07"
     },
     {
       "id": "misiones-iaavim-fomento-audiovisual",
@@ -12378,7 +12378,7 @@
         "en",
         "es"
       ],
-      "resumen": "El mayor festival de documentales de América Latina, con sedes en São Paulo y Río de Janeiro cada abril. Recibe documentales brasileños e internacionales para sus competencias. La inscripción es gratis y suele cerrar a fines de noviembre o principios de diciembre (en 2025 cerró el 30 de noviembre).",
+      "resumen": "El mayor festival de documentales de América Latina, con sedes en São Paulo y Río de Janeiro cada abril. Recibe documentales brasileños e internacionales para sus competencias. La inscripción es gratis y suele cerrar a fines de noviembre o principios de diciembre (en 2025 cerró el 30 de noviembre). El plazo estimado para 2027 ya pasó; la fecha de 2028 está proyectada.",
       "requisitos": [
         "Documentales terminados recientemente (según el reglamento de cada edición).",
         "Las competencias internacionales son para películas hechas fuera de Brasil o coproducciones con empresas extranjeras.",
@@ -12394,7 +12394,7 @@
         "Premios de las competencias; los ganadores pueden calificar para los Oscar según la edición."
       ],
       "apertura": null,
-      "cierre": "2026-11-30",
+      "cierre": "2027-11-30",
       "fechasEstimadas": true,
       "periodicidad": "ANUAL",
       "url": "https://etudoverdade.com.br",
@@ -12407,7 +12407,7 @@
         "It's All True",
         "gratis"
       ],
-      "verificado": "2026-11-09"
+      "verificado": "2026-12-07"
     },
     {
       "id": "br-mostra-sp-inscricao-filmes",
@@ -16605,7 +16605,7 @@
     },
     {
       "id": "nl-jan-van-eyck-academie-2028",
-      "titulo": "Jan van Eyck Academie – Convocatoria de residencias 2028",
+      "titulo": "Jan van Eyck Academie – Convocatoria de residencias",
       "organizacion": "Jan van Eyck Academie",
       "tipo": "RESIDENCIA",
       "disciplinas": [
@@ -16638,7 +16638,7 @@
       "idiomas": [
         "en"
       ],
-      "resumen": "Residencia de investigación y producción en Maastricht, del 15 de enero al 15 de diciembre de 2028, para artistas, diseñadores, arquitectos, curadores, escritores e investigadores. La postulación va del 5 de octubre al 1 de diciembre de 2026 (23:59 CET) y la selección se conoce en mayo de 2027. En el ciclo anterior había tarifa de postulación de 65 € y estipendio mensual.",
+      "resumen": "Residencia de investigación y producción en Maastricht, del 15 de enero al 15 de diciembre de 2028, para artistas, diseñadores, arquitectos, curadores, escritores e investigadores. La postulación va del 5 de octubre al 1 de diciembre de 2026 (23:59 CET) y la selección se conoce en mayo de 2027. En el ciclo anterior había tarifa de postulación de 65 € y estipendio mensual. La convocatoria para 2028 cerró el 1 de diciembre de 2026; las fechas de la siguiente están proyectadas.",
       "requisitos": [
         "Práctica artística, de diseño, curatorial, de escritura o de investigación.",
         "No pueden postular exparticipantes de tiempo completo de otras dos post-academias neerlandesas."
@@ -16649,9 +16649,9 @@
       "beneficios": [
         "Residencia de casi un año con estudio y programa de investigación."
       ],
-      "apertura": "2026-10-05",
-      "cierre": "2026-12-01",
-      "fechasEstimadas": false,
+      "apertura": "2027-10-05",
+      "cierre": "2027-12-01",
+      "fechasEstimadas": true,
       "periodicidad": "ANUAL",
       "url": "https://www.e-flux.com/announcements/6788336/call-for-applications-2028",
       "urlBases": null,
@@ -16661,7 +16661,7 @@
         "residencia",
         "investigación artística"
       ],
-      "verificado": "2026-10-26"
+      "verificado": "2026-12-07"
     },
     {
       "id": "gb-gasworks-residencia-argentina-2027",
@@ -17723,7 +17723,7 @@
       "idiomas": [
         "es"
       ],
-      "resumen": "Festival de cine que se hace en febrero en Punta del Este. Para la 28ª edición (2026) la inscripción cerró el 30 de noviembre de 2025. La página de trámites de la 29ª edición (2027) ya está publicada, pero sin fechas: el cierre está proyectado.",
+      "resumen": "Festival de cine que se hace en febrero en Punta del Este. Para la 28ª edición (2026) la inscripción cerró el 30 de noviembre de 2025. La página de trámites de la 29ª edición (2027) ya está publicada, pero sin fechas: el cierre está proyectado. El plazo proyectado para la edición 2027 ya pasó; la fecha de la siguiente también está proyectada.",
       "requisitos": [
         "Películas terminadas dentro del período que fijen las bases (en ediciones anteriores, desde el 1 de enero del año anterior)."
       ],
@@ -17735,7 +17735,7 @@
         "Premios de las competencias."
       ],
       "apertura": null,
-      "cierre": "2026-11-30",
+      "cierre": "2027-11-30",
       "fechasEstimadas": true,
       "periodicidad": "ANUAL",
       "url": "https://www.gub.uy/tramites/festival-internacional-cine-punta-este-2027-inscripciones-maldonado",
@@ -17746,7 +17746,7 @@
         "festival de cine",
         "Uruguay"
       ],
-      "verificado": "2026-11-09"
+      "verificado": "2026-12-07"
     },
     {
       "id": "cl-fintdaz-iquique",
@@ -18885,6 +18885,646 @@
         "VR"
       ],
       "verificado": "2026-11-30"
+    },
+    {
+      "id": "jujuy-fiesta-provincial-teatro-int",
+      "titulo": "Fiesta Provincial del Teatro de Jujuy – Selección provincial INT",
+      "organizacion": "Instituto Nacional del Teatro (INT) y área de Cultura de Jujuy",
+      "tipo": "FESTIVAL",
+      "disciplinas": [
+        "TEATRO",
+        "TITERES",
+        "DANZA",
+        "CIRCO",
+        "PERFORMANCE"
+      ],
+      "pais": "AR",
+      "paisNombre": "Argentina",
+      "ciudad": "San Salvador de Jujuy",
+      "provincia": "Jujuy",
+      "provinciasElegibles": [
+        "Jujuy"
+      ],
+      "continente": "AMERICA_LATINA",
+      "lat": -24.1858,
+      "lng": -65.2995,
+      "alcance": "REGIONAL",
+      "paisesElegibles": [
+        "AR"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "COMPANIA",
+        "COLECTIVO",
+        "ARTISTA"
+      ],
+      "etapas": [
+        "ESTRENADO",
+        "CIRCULACION"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": 0,
+      "idiomas": [
+        "es"
+      ],
+      "resumen": "Selección provincial del INT para elencos de Jujuy: un jurado elige obras para la Fiesta Provincial y la que representará a la provincia en la Fiesta Nacional del Teatro. La 31ª edición se anunció para el 3 al 8 de noviembre, con la Secretaría de Cultura de Jujuy, el INT y la Fundación DarLoCab. En la convocatoria de 2022 la inscripción cerró el 14 de octubre; la fecha de 2027 está proyectada.",
+      "requisitos": [
+        "Elencos de la provincia (residencia según el reglamento del INT).",
+        "Espectáculo estrenado con funciones ante público (el reglamento suele pedir al menos 4 funciones en fechas distintas).",
+        "No haber participado de fiestas anteriores con la misma obra."
+      ],
+      "documentacion": [
+        "Formulario de inscripción del INT.",
+        "Ficha técnica y artística.",
+        "Registro audiovisual completo del espectáculo.",
+        "Constancia de funciones realizadas."
+      ],
+      "beneficios": [
+        "Participar de la Fiesta Provincial.",
+        "Posibilidad de representar a la provincia en la Fiesta Nacional del Teatro.",
+        "Pago de funciones según reglamento."
+      ],
+      "apertura": null,
+      "cierre": "2027-10-14",
+      "fechasEstimadas": true,
+      "periodicidad": "ANUAL",
+      "url": "https://inteatro.ar/convocatorias/",
+      "urlBases": "https://www.argentina.gob.ar/media/uploads/reglamento_para_las_selecciones_provinciales_y_para_la_fiesta_nacional_del_teatro.pdf",
+      "palabrasClave": [
+        "INT",
+        "Fiesta Provincial del Teatro",
+        "Jujuy",
+        "selectivo"
+      ],
+      "verificado": "2026-12-07"
+    },
+    {
+      "id": "formosa-fiesta-provincial-teatro-int",
+      "titulo": "Fiesta Provincial del Teatro de Formosa – Selección provincial INT",
+      "organizacion": "Instituto Nacional del Teatro (INT) y área de Cultura de Formosa",
+      "tipo": "FESTIVAL",
+      "disciplinas": [
+        "TEATRO",
+        "TITERES",
+        "DANZA",
+        "CIRCO",
+        "PERFORMANCE"
+      ],
+      "pais": "AR",
+      "paisNombre": "Argentina",
+      "ciudad": "Formosa",
+      "provincia": "Formosa",
+      "provinciasElegibles": [
+        "Formosa"
+      ],
+      "continente": "AMERICA_LATINA",
+      "lat": -26.1775,
+      "lng": -58.1781,
+      "alcance": "REGIONAL",
+      "paisesElegibles": [
+        "AR"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "COMPANIA",
+        "COLECTIVO",
+        "ARTISTA"
+      ],
+      "etapas": [
+        "ESTRENADO",
+        "CIRCULACION"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": 0,
+      "idiomas": [
+        "es"
+      ],
+      "resumen": "Selección provincial del INT para elencos de Formosa: un jurado elige obras para la Fiesta Provincial y la que representará a la provincia en la Fiesta Nacional del Teatro. La 32ª edición se hizo del 16 al 19 de marzo con 15 obras. No encontré la fecha de la próxima convocatoria: revisala en inteatro.ar/convocatorias.",
+      "requisitos": [
+        "Elencos de la provincia (residencia según el reglamento del INT).",
+        "Espectáculo estrenado con funciones ante público (el reglamento suele pedir al menos 4 funciones en fechas distintas).",
+        "No haber participado de fiestas anteriores con la misma obra."
+      ],
+      "documentacion": [
+        "Formulario de inscripción del INT.",
+        "Ficha técnica y artística.",
+        "Registro audiovisual completo del espectáculo.",
+        "Constancia de funciones realizadas."
+      ],
+      "beneficios": [
+        "Participar de la Fiesta Provincial.",
+        "Posibilidad de representar a la provincia en la Fiesta Nacional del Teatro.",
+        "Pago de funciones según reglamento."
+      ],
+      "apertura": null,
+      "cierre": null,
+      "fechasEstimadas": true,
+      "periodicidad": "ANUAL",
+      "url": "https://inteatro.ar/convocatorias/",
+      "urlBases": "https://www.argentina.gob.ar/media/uploads/reglamento_para_las_selecciones_provinciales_y_para_la_fiesta_nacional_del_teatro.pdf",
+      "palabrasClave": [
+        "INT",
+        "Fiesta Provincial del Teatro",
+        "Formosa",
+        "selectivo"
+      ],
+      "verificado": "2026-12-07"
+    },
+    {
+      "id": "corrientes-fiesta-provincial-teatro-int",
+      "titulo": "Fiesta Provincial del Teatro de Corrientes – Selección provincial INT",
+      "organizacion": "Instituto Nacional del Teatro (INT) y área de Cultura de Corrientes",
+      "tipo": "FESTIVAL",
+      "disciplinas": [
+        "TEATRO",
+        "TITERES",
+        "DANZA",
+        "CIRCO",
+        "PERFORMANCE"
+      ],
+      "pais": "AR",
+      "paisNombre": "Argentina",
+      "ciudad": "Corrientes",
+      "provincia": "Corrientes",
+      "provinciasElegibles": [
+        "Corrientes"
+      ],
+      "continente": "AMERICA_LATINA",
+      "lat": -27.4692,
+      "lng": -58.8306,
+      "alcance": "REGIONAL",
+      "paisesElegibles": [
+        "AR"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "COMPANIA",
+        "COLECTIVO",
+        "ARTISTA"
+      ],
+      "etapas": [
+        "ESTRENADO",
+        "CIRCULACION"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": 0,
+      "idiomas": [
+        "es"
+      ],
+      "resumen": "Selección provincial del INT para elencos de Corrientes: un jurado elige obras para la Fiesta Provincial y la que representará a la provincia en la Fiesta Nacional del Teatro. La 37ª edición (2023) se hizo del 17 al 20 de mayo en Paso de los Libres, en cogestión entre el INT y el municipio. No encontré la fecha de la próxima convocatoria: revisala en inteatro.ar/convocatorias.",
+      "requisitos": [
+        "Elencos de la provincia (residencia según el reglamento del INT).",
+        "Espectáculo estrenado con funciones ante público (el reglamento suele pedir al menos 4 funciones en fechas distintas).",
+        "No haber participado de fiestas anteriores con la misma obra."
+      ],
+      "documentacion": [
+        "Formulario de inscripción del INT.",
+        "Ficha técnica y artística.",
+        "Registro audiovisual completo del espectáculo.",
+        "Constancia de funciones realizadas."
+      ],
+      "beneficios": [
+        "Participar de la Fiesta Provincial.",
+        "Posibilidad de representar a la provincia en la Fiesta Nacional del Teatro.",
+        "Pago de funciones según reglamento."
+      ],
+      "apertura": null,
+      "cierre": null,
+      "fechasEstimadas": true,
+      "periodicidad": "ANUAL",
+      "url": "https://inteatro.ar/convocatorias/",
+      "urlBases": "https://www.argentina.gob.ar/media/uploads/reglamento_para_las_selecciones_provinciales_y_para_la_fiesta_nacional_del_teatro.pdf",
+      "palabrasClave": [
+        "INT",
+        "Fiesta Provincial del Teatro",
+        "Corrientes",
+        "selectivo"
+      ],
+      "verificado": "2026-12-07"
+    },
+    {
+      "id": "sanluis-fiesta-provincial-teatro-int",
+      "titulo": "Fiesta Provincial del Teatro de San Luis – Selección provincial INT",
+      "organizacion": "Instituto Nacional del Teatro (INT) y área de Cultura de San Luis",
+      "tipo": "FESTIVAL",
+      "disciplinas": [
+        "TEATRO",
+        "TITERES",
+        "DANZA",
+        "CIRCO",
+        "PERFORMANCE"
+      ],
+      "pais": "AR",
+      "paisNombre": "Argentina",
+      "ciudad": "San Luis",
+      "provincia": "San Luis",
+      "provinciasElegibles": [
+        "San Luis"
+      ],
+      "continente": "AMERICA_LATINA",
+      "lat": -33.3017,
+      "lng": -66.3378,
+      "alcance": "REGIONAL",
+      "paisesElegibles": [
+        "AR"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "COMPANIA",
+        "COLECTIVO",
+        "ARTISTA"
+      ],
+      "etapas": [
+        "ESTRENADO",
+        "CIRCULACION"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": 0,
+      "idiomas": [
+        "es"
+      ],
+      "resumen": "Selección provincial del INT para elencos de San Luis: un jurado elige obras para la Fiesta Provincial y la que representará a la provincia en la Fiesta Nacional del Teatro. El INT hace selecciones provinciales en todas las provincias para elegir quién va a la Fiesta Nacional del Teatro. No encontré la fecha de la próxima convocatoria en San Luis: revisala en inteatro.ar/convocatorias.",
+      "requisitos": [
+        "Elencos de la provincia (residencia según el reglamento del INT).",
+        "Espectáculo estrenado con funciones ante público (el reglamento suele pedir al menos 4 funciones en fechas distintas).",
+        "No haber participado de fiestas anteriores con la misma obra."
+      ],
+      "documentacion": [
+        "Formulario de inscripción del INT.",
+        "Ficha técnica y artística.",
+        "Registro audiovisual completo del espectáculo.",
+        "Constancia de funciones realizadas."
+      ],
+      "beneficios": [
+        "Participar de la Fiesta Provincial.",
+        "Posibilidad de representar a la provincia en la Fiesta Nacional del Teatro.",
+        "Pago de funciones según reglamento."
+      ],
+      "apertura": null,
+      "cierre": null,
+      "fechasEstimadas": true,
+      "periodicidad": "ANUAL",
+      "url": "https://inteatro.ar/convocatorias/",
+      "urlBases": "https://www.argentina.gob.ar/media/uploads/reglamento_para_las_selecciones_provinciales_y_para_la_fiesta_nacional_del_teatro.pdf",
+      "palabrasClave": [
+        "INT",
+        "Fiesta Provincial del Teatro",
+        "San Luis",
+        "selectivo"
+      ],
+      "verificado": "2026-12-07"
+    },
+    {
+      "id": "larioja-fiesta-provincial-teatro-int",
+      "titulo": "Fiesta Provincial del Teatro de La Rioja – Selección provincial INT",
+      "organizacion": "Instituto Nacional del Teatro (INT) y área de Cultura de La Rioja",
+      "tipo": "FESTIVAL",
+      "disciplinas": [
+        "TEATRO",
+        "TITERES",
+        "DANZA",
+        "CIRCO",
+        "PERFORMANCE"
+      ],
+      "pais": "AR",
+      "paisNombre": "Argentina",
+      "ciudad": "La Rioja",
+      "provincia": "La Rioja",
+      "provinciasElegibles": [
+        "La Rioja"
+      ],
+      "continente": "AMERICA_LATINA",
+      "lat": -29.4131,
+      "lng": -66.8558,
+      "alcance": "REGIONAL",
+      "paisesElegibles": [
+        "AR"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "COMPANIA",
+        "COLECTIVO",
+        "ARTISTA"
+      ],
+      "etapas": [
+        "ESTRENADO",
+        "CIRCULACION"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": 0,
+      "idiomas": [
+        "es"
+      ],
+      "resumen": "Selección provincial del INT para elencos de La Rioja: un jurado elige obras para la Fiesta Provincial y la que representará a la provincia en la Fiesta Nacional del Teatro. El INT hace selecciones provinciales en todas las provincias para elegir quién va a la Fiesta Nacional del Teatro. No encontré la fecha de la próxima convocatoria en La Rioja: revisala en inteatro.ar/convocatorias.",
+      "requisitos": [
+        "Elencos de la provincia (residencia según el reglamento del INT).",
+        "Espectáculo estrenado con funciones ante público (el reglamento suele pedir al menos 4 funciones en fechas distintas).",
+        "No haber participado de fiestas anteriores con la misma obra."
+      ],
+      "documentacion": [
+        "Formulario de inscripción del INT.",
+        "Ficha técnica y artística.",
+        "Registro audiovisual completo del espectáculo.",
+        "Constancia de funciones realizadas."
+      ],
+      "beneficios": [
+        "Participar de la Fiesta Provincial.",
+        "Posibilidad de representar a la provincia en la Fiesta Nacional del Teatro.",
+        "Pago de funciones según reglamento."
+      ],
+      "apertura": null,
+      "cierre": null,
+      "fechasEstimadas": true,
+      "periodicidad": "ANUAL",
+      "url": "https://inteatro.ar/convocatorias/",
+      "urlBases": "https://www.argentina.gob.ar/media/uploads/reglamento_para_las_selecciones_provinciales_y_para_la_fiesta_nacional_del_teatro.pdf",
+      "palabrasClave": [
+        "INT",
+        "Fiesta Provincial del Teatro",
+        "La Rioja",
+        "selectivo"
+      ],
+      "verificado": "2026-12-07"
+    },
+    {
+      "id": "sde-fiesta-provincial-teatro-int",
+      "titulo": "Fiesta Provincial del Teatro de Santiago del Estero – Selección provincial INT",
+      "organizacion": "Instituto Nacional del Teatro (INT) y área de Cultura de Santiago del Estero",
+      "tipo": "FESTIVAL",
+      "disciplinas": [
+        "TEATRO",
+        "TITERES",
+        "DANZA",
+        "CIRCO",
+        "PERFORMANCE"
+      ],
+      "pais": "AR",
+      "paisNombre": "Argentina",
+      "ciudad": "Santiago del Estero",
+      "provincia": "Santiago del Estero",
+      "provinciasElegibles": [
+        "Santiago del Estero"
+      ],
+      "continente": "AMERICA_LATINA",
+      "lat": -27.7834,
+      "lng": -64.2642,
+      "alcance": "REGIONAL",
+      "paisesElegibles": [
+        "AR"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "COMPANIA",
+        "COLECTIVO",
+        "ARTISTA"
+      ],
+      "etapas": [
+        "ESTRENADO",
+        "CIRCULACION"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": 0,
+      "idiomas": [
+        "es"
+      ],
+      "resumen": "Selección provincial del INT para elencos de Santiago del Estero: un jurado elige obras para la Fiesta Provincial y la que representará a la provincia en la Fiesta Nacional del Teatro. El INT hace selecciones provinciales en todas las provincias para elegir quién va a la Fiesta Nacional del Teatro. No encontré la fecha de la próxima convocatoria en Santiago del Estero: revisala en inteatro.ar/convocatorias.",
+      "requisitos": [
+        "Elencos de la provincia (residencia según el reglamento del INT).",
+        "Espectáculo estrenado con funciones ante público (el reglamento suele pedir al menos 4 funciones en fechas distintas).",
+        "No haber participado de fiestas anteriores con la misma obra."
+      ],
+      "documentacion": [
+        "Formulario de inscripción del INT.",
+        "Ficha técnica y artística.",
+        "Registro audiovisual completo del espectáculo.",
+        "Constancia de funciones realizadas."
+      ],
+      "beneficios": [
+        "Participar de la Fiesta Provincial.",
+        "Posibilidad de representar a la provincia en la Fiesta Nacional del Teatro.",
+        "Pago de funciones según reglamento."
+      ],
+      "apertura": null,
+      "cierre": null,
+      "fechasEstimadas": true,
+      "periodicidad": "ANUAL",
+      "url": "https://inteatro.ar/convocatorias/",
+      "urlBases": "https://www.argentina.gob.ar/media/uploads/reglamento_para_las_selecciones_provinciales_y_para_la_fiesta_nacional_del_teatro.pdf",
+      "palabrasClave": [
+        "INT",
+        "Fiesta Provincial del Teatro",
+        "Santiago del Estero",
+        "selectivo"
+      ],
+      "verificado": "2026-12-07"
+    },
+    {
+      "id": "tdf-turba-festival-2027",
+      "titulo": "TURBA Festival 2027 – Convocatoria para artistas del movimiento de Sudamérica",
+      "organizacion": "TURBA Festival",
+      "tipo": "FESTIVAL",
+      "disciplinas": [
+        "DANZA",
+        "PERFORMANCE"
+      ],
+      "pais": "AR",
+      "paisNombre": "Argentina",
+      "ciudad": "Ushuaia",
+      "provincia": "Tierra del Fuego",
+      "provinciasElegibles": [],
+      "continente": "AMERICA_LATINA",
+      "lat": -54.8019,
+      "lng": -68.303,
+      "alcance": "INTERNACIONAL",
+      "paisesElegibles": [
+        "BO",
+        "BR",
+        "CL",
+        "CO",
+        "EC",
+        "GY",
+        "PY",
+        "PE",
+        "SR",
+        "UY",
+        "VE"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "ARTISTA",
+        "COMPANIA",
+        "COLECTIVO"
+      ],
+      "etapas": [
+        "ESTRENADO",
+        "CIRCULACION"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": null,
+      "idiomas": [
+        "es"
+      ],
+      "resumen": "Tercera edición del festival de artes del movimiento en Ushuaia, del 15 al 25 de abril de 2027. Convoca a artistas de danza, performance y prácticas afines de países sudamericanos, sin incluir Argentina. Cubre pasajes, hasta tres noches de alojamiento y comidas. No encontré la fecha de cierre: revisala en la convocatoria.",
+      "requisitos": [
+        "Artistas de Sudamérica, salvo Argentina.",
+        "Obras para público adulto, de al menos 40 minutos, adaptables a teatro y espacios no convencionales.",
+        "No se aceptan obras al aire libre."
+      ],
+      "documentacion": [
+        "Postulación según la convocatoria del festival."
+      ],
+      "beneficios": [
+        "Pasajes de ida y vuelta.",
+        "Hasta tres noches de alojamiento y comidas.",
+        "Apoyo técnico."
+      ],
+      "apertura": null,
+      "cierre": null,
+      "fechasEstimadas": true,
+      "periodicidad": "ANUAL",
+      "url": "https://on-the-move.org/news/turba-festival-2027-call-south-american-performing-artists-argentina",
+      "urlBases": null,
+      "palabrasClave": [
+        "TURBA",
+        "Ushuaia",
+        "Tierra del Fuego",
+        "danza",
+        "performance"
+      ],
+      "verificado": "2026-12-07"
+    },
+    {
+      "id": "tdf-festival-cine-fin-del-mundo",
+      "titulo": "Festival Internacional de Cine del Fin del Mundo (Ushuaia) – Convocatoria de películas",
+      "organizacion": "Festival Internacional de Cine del Fin del Mundo",
+      "tipo": "FESTIVAL",
+      "disciplinas": [
+        "CINE"
+      ],
+      "pais": "AR",
+      "paisNombre": "Argentina",
+      "ciudad": "Ushuaia",
+      "provincia": "Tierra del Fuego",
+      "provinciasElegibles": [],
+      "continente": "AMERICA_LATINA",
+      "lat": -54.8019,
+      "lng": -68.303,
+      "alcance": "INTERNACIONAL",
+      "paisesElegibles": [
+        "*"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "ARTISTA",
+        "PRODUCTOR"
+      ],
+      "etapas": [
+        "ESTRENADO"
+      ],
+      "montoMax": null,
+      "moneda": null,
+      "costoInscripcion": null,
+      "idiomas": [
+        "es"
+      ],
+      "resumen": "Festival de cine competitivo de Ushuaia, creado en 2022, que recibe ficción (narrativa, animación, experimental) y documental. La quinta edición fue del 22 al 26 de abril de 2026 en la sala Niní Marshall. No encontré las fechas de la convocatoria 2027: seguí su página de FilmFreeway.",
+      "requisitos": [
+        "Ficción o documental según las bases de cada edición."
+      ],
+      "documentacion": [
+        "Inscripción por FilmFreeway."
+      ],
+      "beneficios": [
+        "Exhibición en el festival.",
+        "Premios de la competencia."
+      ],
+      "apertura": null,
+      "cierre": null,
+      "fechasEstimadas": true,
+      "periodicidad": "ANUAL",
+      "url": "https://filmfreeway.com/FestivaldelFindelMundoUshuaia",
+      "urlBases": null,
+      "palabrasClave": [
+        "Fin del Mundo",
+        "Ushuaia",
+        "Tierra del Fuego",
+        "festival de cine"
+      ],
+      "verificado": "2026-12-07"
+    },
+    {
+      "id": "uy-tierras-raras-festival",
+      "titulo": "TIERRAS RARAS – Festival de Cine Latinoamericano (Montevideo)",
+      "organizacion": "TIERRAS RARAS",
+      "tipo": "FESTIVAL",
+      "disciplinas": [
+        "CINE"
+      ],
+      "pais": "UY",
+      "paisNombre": "Uruguay",
+      "ciudad": "Montevideo",
+      "provincia": "Montevideo",
+      "provinciasElegibles": [],
+      "continente": "AMERICA_LATINA",
+      "lat": -34.9011,
+      "lng": -56.1645,
+      "alcance": "INTERNACIONAL",
+      "paisesElegibles": [
+        "*"
+      ],
+      "edadMin": null,
+      "edadMax": null,
+      "perfiles": [
+        "ARTISTA",
+        "PRODUCTOR"
+      ],
+      "etapas": [
+        "ESTRENADO"
+      ],
+      "montoMax": 250,
+      "moneda": "USD",
+      "costoInscripcion": null,
+      "idiomas": [
+        "es"
+      ],
+      "resumen": "Festival de cortos latinoamericanos en Montevideo, del 13 al 20 de febrero de 2027. Tiene una competencia de cortos latinoamericanos de hasta 30 minutos y otra para cortos uruguayos (Cantera Oriental), cada una con premio de 250 USD. Según un listado, la convocatoria fue del 24 de agosto al 24 de noviembre de 2026, con prórroga al 24 de diciembre; confirmalo en FilmFreeway.",
+      "requisitos": [
+        "Cortos de hasta 30 minutos con al menos un director nacido o naturalizado en Latinoamérica."
+      ],
+      "documentacion": [
+        "Inscripción por FilmFreeway (Cantera Oriental, por formulario de Google)."
+      ],
+      "beneficios": [
+        "250 USD y estatuilla en cada competencia."
+      ],
+      "apertura": "2026-08-24",
+      "cierre": "2026-12-24",
+      "fechasEstimadas": false,
+      "periodicidad": "ANUAL",
+      "url": "https://filmfreeway.com/TierrasRaras",
+      "urlBases": null,
+      "palabrasClave": [
+        "Tierras Raras",
+        "Montevideo",
+        "cortometraje",
+        "Latinoamérica"
+      ],
+      "verificado": "2026-12-07"
     }
   ]
 }
